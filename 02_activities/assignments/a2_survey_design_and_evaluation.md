@@ -40,26 +40,45 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `1`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The point of this survey is to figure out why so many entry-level and lower-level employees are leaving and what could be changed to make people want to stay. HR will use the answers to decide what to fix, whether that's pay, management, workload or something else. 
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target population: All entry-level and lower-level employees at the company. This includes current staff and people who left within the last 12 months. 
+
+Sampling frame: HR's internal records. For current staff - the employee directory. For people who left - the exit records that still have their contact info. 
+
+Sampling units: Individual employees. One person is one sampling unit.
+
+Observational units: Same as the sampling units. Each employee is the one giving the answers. 
+
+Sampling strategy: Stratified random sampling with two strata, current employees and former employees from the past 12 months. Within each stratum, employees are picked at random. This makes sense because the two groups give different but useful info. Current employees know what's making them think about leaving. Former employees know why they actually left. Stratifying makes sure both voices are heard instead of leaning on whichever group is easier to reach.
+
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
+1. Are you currently employed at the company, or have you left in the past 12 months?
+- currently employed
+- left in the past 12 months
+2. How long have you been (or were you) at the company?
+- Less than 6 months
+- 6 months to 1 year
+- 1 to 2 years
+- More than 2 years
+3. How fair do you feel your pay is (or was) compared to similar jobs at other companies?
+- Very unfair / Somewhat unfair / Neutral / Somewhat fair / Very fair
+4. How clear are (or were) the opportunities to grow into a higher position?
+- Very unclear / Somewhat unclear / Neutral / Somewhat clear / Very clear
+5. (For current employees only) How likely are you to look for a new job in the next 6 months?
+- Very unlikely / Unlikely / Neutral / Likely / Very likely
+6. (For former employees only) What was the main reason you left?
+- Pay / Management / Lack of growth / Workload / Found a better role / Other (please specify)
 7. write your question here... (optional)
 8. write your question here... (optional)
 9. write your question here... (optional)
@@ -71,7 +90,22 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: Stratified probability sample. The strata were defined at the province and Census Metropolitan Area (CMA) level, with 27 strata in total. They also used something called "rejective sampling" where non-volunteers were sub-sampled so volunteers were more represented in the final sample.
+2. Sample size: A field sample of about 50,000 units was used, around 40,000 invitation letters were sent, and they aimed for about 24,000 completed questionnaires. The final number of respondents was around 16,000.
+3. Target population: All persons aged 15 and over living in private households in the ten provinces of Canada. Residents of Yukon, Northwest Territories, Nunavut and full-time residents of institutions were excluded.
+4. Sampling frame: A frame that combined landline and cellular telephone numbers from the Census and various administrative sources with Statistics Canada's dwelling frame. Records on the frame were groups of one or more telephone numbers tied to the same address.
+5. Survey mode: This was the first cycle of the GSS GVP that offered an online option. Respondents could either complete an electronic questionnaire (EQ) online or do a telephone interview (CATI). For households with a known address, contact was first made by mail with instructions on how to access the online survey.
+6. Timeline: Data was collected from September 4 to December 28, 2018.
+7. Response rate: approx. 41-42 %. This was lower than older GSS cycles which historically had higher response rates.
+8. Weights: Each respondent was given a survey weight that represents the number of people in the population they stand for. Bootstrap weights were also provided so users can estimate sampling variability properly.
+9. Data processing: All responses were captured directly in the electronic questionnaire appplication. Income data was not asked directly. Instead, personal income was obtained by linking respondents to their 2017 tax data (T1FF) for the 81.9% who agreed to the linkage. Family income was obtained for 81.7% of households the same way.
+10. Cleaning, imputation, etc: Missing income info was imputed for respondents whose tax data was not available. Other variables in the donation file were also imputed using responses from people with similar characteristics. The user guide says the imputation process worked well to fill in incomplete responses.
+11. Sources of error: Sampling error and non-sampling error including coverage error, non-response, measurement error, and processing error.
+12. Limitations and known biases: Because the 2018 cycle moved to online questionnaires for the first time, the results are not directly comparable to earlier cycles. The lower response rate raises the risk of non-response bias. Coverage is limited to the ten provinces so people in the three territories are not represented. Full-time residents of institutions are also excluded. 
+13. Documentation links:
+- Main survey page: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
+- User Guide and PUMF documentation (catalogue 45-25-0011): https://www150.statcan.gc.ca/n1/en/catalogue/45250011
+- Public release in The Daily (Jan 26, 2021): https://www150.statcan.gc.ca/n1/daily-quotidien/210126/dq210126h-eng.htm
 ```
 
 ## Rubric
